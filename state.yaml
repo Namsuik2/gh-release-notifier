@@ -7,14 +7,14 @@ states:
     published_at: 2026-11-23 18:44:31+00:00
     tag_name: pycharm/2026.3.1-rc-2
   microsoft/vscode:
-    html_url: https://github.com/microsoft/vscode/releases/tag/1.147.0
-    id: 449777665
-    name: 1.147.0
-    published_at: 2026-11-18 09:45:23+00:00
-    tag_name: 1.147.0
+    html_url: https://github.com/microsoft/vscode/releases/tag/1.148.0
+    id: 457908058
+    name: 1.148.0
+    published_at: 2026-11-25 09:44:02+00:00
+    tag_name: 1.148.0
   spring-projects/spring-boot:
-    html_url: https://github.com/spring-projects/spring-boot/releases/tag/v4.1.2
-    id: 420982757
-    name: v4.1.2
-    published_at: 2026-10-22 17:04:04+00:00
-    tag_name: v4.1.2
+    html_url: https://github.com/spring-projects/spring-boot/releases/tag/v4.2.0
+    id: 451980997
+    name: v4.2.0
+    published_at: 2026-11-19 22:00:24+00:00
+    tag_name: v4.2.0
