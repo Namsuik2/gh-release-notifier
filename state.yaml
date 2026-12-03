@@ -1,11 +1,11 @@
 ---
 states:
   JetBrains/intellij-community:
-    html_url: https://github.com/JetBrains/intellij-community/releases/tag/pycharm/2025.3.6.3
-    id: 455746057
-    name: pycharm/2025.3.6.3
-    published_at: 2026-11-23 17:17:07+00:00
-    tag_name: pycharm/2025.3.6.3
+    html_url: https://github.com/JetBrains/intellij-community/releases/tag/idea/2026.3.1
+    id: 468036294
+    name: idea/2026.3.1
+    published_at: 2026-12-03 16:35:30+00:00
+    tag_name: idea/2026.3.1
   microsoft/vscode:
     html_url: https://github.com/microsoft/vscode/releases/tag/1.149.0
     id: 466434583
